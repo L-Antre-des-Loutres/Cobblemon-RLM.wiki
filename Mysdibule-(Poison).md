@@ -2,6 +2,8 @@
 
 > Cette forme de Mysdibule a été empoisonnée alors qu’elle n’était encore qu’un Minibule. Depuis, une aura toxique émane en permanence de son chignon, dissuadant quiconque de l’approcher. Pour contenir cette malédiction, il canalise ses pouvoirs magiques. Bien que cela atténue les effets du poison, cet effort lui demande une énergie considérable.
 
+<img src="https://github.com/L-Antre-des-Loutres/Cobblemon-RLM/wiki/images/mawile-poison.png" alt="Mysdibule (Poison)" width="300">
+
 |  |  |
 | --- | --- |
 | **Type** | Poison / Fée |
@@ -33,6 +35,8 @@
 ## Méga-Évolution
 
 > La Méga-Évolution lui a conféré la puissance nécessaire pour maîtriser pleinement son poison. Libéré de ses entraves, ce Mysdibule révèle enfin son véritable potentiel, affichant une confiance et une joie nouvelles. Il reste toutefois conscient que cette puissance n’est que temporaire.
+
+<img src="https://github.com/L-Antre-des-Loutres/Cobblemon-RLM/wiki/images/mawile-poison_mega.png" alt="Mysdibule (Poison)" width="300">
 
 |  |  |
 | --- | --- |

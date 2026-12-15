@@ -2,6 +2,8 @@
 
 > Extrêmement faible, ce Pokémon a conscience de son potentiel. Il médite scrupuleusement tous les jours en pensant au jour où il sera grand et fort, capable d’enfin être fier de sa force.
 
+<img src="https://github.com/L-Antre-des-Loutres/Cobblemon-RLM/wiki/images/tinywone.png" alt="Ptimek" width="300">
+
 |  |  |
 | --- | --- |
 | **Type** | Insecte |

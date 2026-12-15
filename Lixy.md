@@ -2,6 +2,8 @@
 
 > En raison de changements environnementaux, ce Lixy a dû s'adapter au froid. Il est connu pour être extrêmement timide et réservé, préférant rester caché et fuir devant le danger.
 
+<img src="https://github.com/L-Antre-des-Loutres/Cobblemon-RLM/wiki/images/shinx-rlm.png" alt="Lixy" width="300">
+
 |  |  |
 | --- | --- |
 | **Type** | Glace |

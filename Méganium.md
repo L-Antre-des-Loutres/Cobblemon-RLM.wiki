@@ -2,6 +2,8 @@
 
 > Doté d'une mèche courte et d'une nature impitoyable, ce Pokémon est souvent évité à cause de son tempérament féroce. Cependant, pour les rares personnes qui parviennent à gagner son respect, il devient un gardien intensément loyal.
 
+<img src="https://github.com/L-Antre-des-Loutres/Cobblemon-RLM/wiki/images/meganium-rlm.png" alt="Méganium" width="300">
+
 |  |  |
 | --- | --- |
 | **Type** | Plante / Acier |

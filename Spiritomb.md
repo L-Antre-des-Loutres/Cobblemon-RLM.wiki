@@ -2,6 +2,8 @@
 
 > Portant un masque de démon Oni, ce Spiritomb n'est pas lié à une clé de voûte, mais a choisi d'habiter une ancienne statue Jizo. Il agit comme une sentinelle spectrale, utilisant son apparence effrayante pour repousser les mauvais esprits.
 
+<img src="https://github.com/L-Antre-des-Loutres/Cobblemon-RLM/wiki/images/spiritomb-rlm.png" alt="Spiritomb" width="300">
+
 |  |  |
 | --- | --- |
 | **Type** | Feu / Ténèbres |

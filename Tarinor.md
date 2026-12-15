@@ -2,6 +2,8 @@
 
 > Extrêmement décontracté, ce Tarinor passe sa vie entière à se prélasser sur les plages. Il est si sédentaire qu'il finit souvent partiellement enterré dans le sable. Les vacanciers l'adorent et le décorent fréquemment de petits chapeaux ou de lunettes de soleil.
 
+<img src="https://github.com/L-Antre-des-Loutres/Cobblemon-RLM/wiki/images/nosepass-rlm.png" alt="Tarinor" width="300">
+
 |  |  |
 | --- | --- |
 | **Type** | Roche / Fée |

@@ -2,6 +2,8 @@
 
 > Enfin évolué, les Guerriek sont fiers de leur force. Cependant, ils ne se reposent pas sur leurs lauriers et continuent de s’entraîner rigoureusement. Bien qu’ils possèdent de puissants pouvoirs psychiques, les Guerriek semblent préférer user de leur force physique en combat.
 
+<img src="https://github.com/L-Antre-des-Loutres/Cobblemon-RLM/wiki/images/wamek.png" alt="Guerriek" width="300">
+
 |  |  |
 | --- | --- |
 | **Type** | Insecte / Combat |
@@ -33,6 +35,8 @@
 ## Méga-Évolution
 
 > La Méga-Évolution a encore accru sa force. Désormais plus grand, plus résistant et plus puissant, il entre au combat avec l’assurance de la victoire.
+
+<img src="https://github.com/L-Antre-des-Loutres/Cobblemon-RLM/wiki/images/wamek_mega.png" alt="Guerriek" width="300">
 
 |  |  |
 | --- | --- |

@@ -1,5 +1,7 @@
 <!-- Page générée automatiquement : les modifications faites ici seront perdues. -->
 
+<img src="https://github.com/L-Antre-des-Loutres/Cobblemon-RLM/wiki/images/kotora.png" alt="Kotora" width="300">
+
 |  |  |
 | --- | --- |
 | **Type** | Électrik / Fée |

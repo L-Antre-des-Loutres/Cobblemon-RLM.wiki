@@ -2,6 +2,8 @@
 
 > Carabaffe est un rêveur persistant, souvent trouvé en train de pratiquer des manœuvres aériennes en sautant dans les courants ascendants. Ses oreilles-ailes ne lui permettent que de planer brièvement, mais il reste déterminé.
 
+<img src="https://github.com/L-Antre-des-Loutres/Cobblemon-RLM/wiki/images/wartortle-rlm.png" alt="Carabaffe" width="300">
+
 |  |  |
 | --- | --- |
 | **Type** | Eau |

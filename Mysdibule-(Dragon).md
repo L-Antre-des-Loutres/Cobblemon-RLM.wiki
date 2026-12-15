@@ -2,6 +2,8 @@
 
 > Grâce à un entraînement rigoureux, ce Mysdibule ne possède plus une simple mâchoire derrière la tête, mais un véritable dragon capable de déchaîner des attaques dévastatrices. Sa force imposante lui confère un tempérament fier et inébranlable.
 
+<img src="https://github.com/L-Antre-des-Loutres/Cobblemon-RLM/wiki/images/mawile-dragon.png" alt="Mysdibule (Dragon)" width="300">
+
 |  |  |
 | --- | --- |
 | **Type** | Dragon / Fée |
@@ -33,6 +35,8 @@
 ## Méga-Évolution
 
 > Spectaculaires en apparence, les deux dragons supplémentaires obtenus par la Méga-Évolution ne sont pas de simples ornements. Sous cette forme, ce Pokémon déploie une puissance colossale et peut lancer des assauts capables de tout balayer sur son passage.
+
+<img src="https://github.com/L-Antre-des-Loutres/Cobblemon-RLM/wiki/images/mawile-dragon_mega.png" alt="Mysdibule (Dragon)" width="300">
 
 |  |  |
 | --- | --- |

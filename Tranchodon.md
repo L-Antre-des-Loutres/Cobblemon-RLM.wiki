@@ -2,6 +2,8 @@
 
 > Son corps s'est adapté à un environnement hostile, imprégnant ses redoutables lames d'un poison mortel. D'un simple coup, il tranche ses adversaires tout en inoculant une toxine fulgurante.
 
+<img src="https://github.com/L-Antre-des-Loutres/Cobblemon-RLM/wiki/images/haxorus-rlm.png" alt="Tranchodon" width="300">
+
 |  |  |
 | --- | --- |
 | **Type** | Dragon / Poison |

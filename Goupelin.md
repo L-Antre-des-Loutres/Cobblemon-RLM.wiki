@@ -2,6 +2,8 @@
 
 > Maître de l'arcane, Goupelin est un magicien malicieux des bois. Bien qu'il aime jouer des tours à ceux qui entrent dans son domaine sombre, il possède un cœur pur ; il est connu pour guider secrètement les personnes égarées vers la sortie de la forêt à l'aide de feux follets magiques.
 
+<img src="https://github.com/L-Antre-des-Loutres/Cobblemon-RLM/wiki/images/delphox-rlm.png" alt="Goupelin" width="300">
+
 |  |  |
 | --- | --- |
 | **Type** | Feu / Fée |

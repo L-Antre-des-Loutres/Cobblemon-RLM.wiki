@@ -2,6 +2,8 @@
 
 > Vivant au plus profond des forêts sombres, cette variante de Roussil a commencé à puiser dans des énergies mystiques. Bien que sa magie soit encore limitée, il utilise de petites illusions vacillantes pour effrayer les voyageurs. On le voit souvent s'entraîner en faisant danser les ombres entre les arbres.
 
+<img src="https://github.com/L-Antre-des-Loutres/Cobblemon-RLM/wiki/images/braixen-rlm.png" alt="Roussil" width="300">
+
 |  |  |
 | --- | --- |
 | **Type** | Feu / Fée |

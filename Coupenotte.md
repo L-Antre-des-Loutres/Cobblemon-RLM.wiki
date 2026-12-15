@@ -2,6 +2,8 @@
 
 > Coupenotte a développé des défenses naturelles pour survivre dans son habitat difficile. Ses crocs acérés et sa peau résistante lui permettent de se défendre contre les prédateurs et de chasser efficacement.
 
+<img src="https://github.com/L-Antre-des-Loutres/Cobblemon-RLM/wiki/images/axew-rlm.png" alt="Coupenotte" width="300">
+
 |  |  |
 | --- | --- |
 | **Type** | Dragon / Normal |

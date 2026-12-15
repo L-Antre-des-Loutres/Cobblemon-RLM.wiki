@@ -2,6 +2,8 @@
 
 > Devenu un véritable canal d'énergie spirituelle, l'orbe sur sa queue agit comme un phare pour les âmes égarées. Il n'émet pas de lumière pour guider les navires, mais pour mener les esprits errants vers l'au-delà. Ses décharges électriques sont silencieuses, apparaissant comme des apparitions fantomatiques qui s'évanouissent à l'impact.
 
+<img src="https://github.com/L-Antre-des-Loutres/Cobblemon-RLM/wiki/images/ampharos-rlm.png" alt="Pharamp" width="300">
+
 |  |  |
 | --- | --- |
 | **Type** | Électrik / Spectre |
@@ -32,6 +34,8 @@
 ## Méga-Évolution
 
 > Lorsqu’il méga-évolue, l’énergie spirituelle en lui devient incontrôlable. Submergé par la colère, il libère de violentes décharges d’électricité spectrale qui déchirent l’air telles des âmes hurlantes. L’orbe au bout de sa queue brille d’une lueur sinistre : elle ne guide plus doucement les esprits, mais les entraîne de force vers leur repos final. Dans cet état, sa seule présence suffit à faire trembler les plus courageux.
+
+<img src="https://github.com/L-Antre-des-Loutres/Cobblemon-RLM/wiki/images/ampharos-rlm_mega.png" alt="Pharamp" width="300">
 
 |  |  |
 | --- | --- |

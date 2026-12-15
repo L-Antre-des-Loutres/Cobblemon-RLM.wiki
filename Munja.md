@@ -2,6 +2,8 @@
 
 > Quand Ningale mue sous l'eau, sa carapace vide coule et fusionne avec les trésors des fonds marins. Avec le temps, ces restes de corail et de fossiles donnent une nouvelle vie spectrale à la coque. Ce Munja aquatique reste parfaitement immobile, se faisant passer pour un récif.
 
+<img src="https://github.com/L-Antre-des-Loutres/Cobblemon-RLM/wiki/images/shedinja-rlm.png" alt="Munja" width="300">
+
 |  |  |
 | --- | --- |
 | **Type** | Eau / Roche |

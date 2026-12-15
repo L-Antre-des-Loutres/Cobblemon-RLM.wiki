@@ -2,6 +2,8 @@
 
 > Souvent confondu avec une simple formation rocheuse, Galama est un Pokémon remarquablement calme qui possède une plaque épaisse en forme de carapace sur la tête. Ce casque naturel est presque indestructible, permettant à Galama d'ignorer la plupart des menaces pendant qu'il se repose. Il est si détendu que l'on voit souvent de petits Pokémon faire la sieste à l'ombre de sa tête métallique.
 
+<img src="https://github.com/L-Antre-des-Loutres/Cobblemon-RLM/wiki/images/galama.png" alt="Galama" width="300">
+
 |  |  |
 | --- | --- |
 | **Type** | Acier / Normal |

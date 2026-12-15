@@ -2,6 +2,8 @@
 
 > Habituellement calme, la colère de ce Pingoléon est insupportable. Il génère des torrents d'électricité depuis ses cornes et invoque des vagues massives pour submerger ses proies. En raison de son pouvoir destructeur, il est profondément craint par les autres Pokémon sauvages.
 
+<img src="https://github.com/L-Antre-des-Loutres/Cobblemon-RLM/wiki/images/empoleon-rlm.png" alt="Pingoléon" width="300">
+
 |  |  |
 | --- | --- |
 | **Type** | Eau / Électrik |

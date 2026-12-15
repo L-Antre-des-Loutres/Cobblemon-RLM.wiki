@@ -2,6 +2,8 @@
 
 > Après qu'un violent orage a frappé un troupeau près d'un ancien cimetière, ces Wattouat ont renaît avec une énergie fantomatique. Leur laine ne stocke plus l'électricité statique, mais plutôt les esprits persistants des défunts, brillant d'une lueur bleue étrange.
 
+<img src="https://github.com/L-Antre-des-Loutres/Cobblemon-RLM/wiki/images/mareep-rlm.png" alt="Wattouat" width="300">
+
 |  |  |
 | --- | --- |
 | **Type** | Électrik / Spectre |

@@ -2,6 +2,8 @@
 
 > Toujours perdu et incapable de se tenir correctement, les scientifiques n'ont pas encore découvert le miracle derrière la survie de cette espèce. Malgré ses pensées limitées, Flammiko est incroyablement amical et ferait n'importe quoi pour protéger ses amis.
 
+<img src="https://github.com/L-Antre-des-Loutres/Cobblemon-RLM/wiki/images/flammiko.png" alt="Flammiko" width="300">
+
 |  |  |
 | --- | --- |
 | **Type** | Feu / Électrik |
@@ -32,6 +34,8 @@
 ## Méga-Évolution
 
 > Même avec la méga évolution, il reste tout autant ridicule et désicilibré. Malgré ça, il est important de ne pas le sous-estimer car Méga-Flammiko possède une puissance térrifiante.
+
+<img src="https://github.com/L-Antre-des-Loutres/Cobblemon-RLM/wiki/images/flammiko_mega.png" alt="Flammiko" width="300">
 
 |  |  |
 | --- | --- |

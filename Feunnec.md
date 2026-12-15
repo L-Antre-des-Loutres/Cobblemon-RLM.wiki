@@ -2,6 +2,8 @@
 
 > Aperçu à la lisière des forêts enchantées, cette variante de Feunnec dégage une chaleur mystique subtile. Contrairement à son homologue de Kalos, il est attiré par les ruines anciennes où il s'y love pour absorber l'énergie magique latente contenue dans les pierres. Ses oreilles, inhabituellement longues et pointues, captent des vibrations arcaniques imperceptibles pour les autres.
 
+<img src="https://github.com/L-Antre-des-Loutres/Cobblemon-RLM/wiki/images/fennekin-rlm.png" alt="Feunnec" width="300">
+
 |  |  |
 | --- | --- |
 | **Type** | Feu / Fée |

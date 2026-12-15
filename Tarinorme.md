@@ -2,6 +2,8 @@
 
 > Véritable pilier social du rivage, Tarinorme n'aime rien de plus que de 'ne rien faire' aux côtés des humains. Comme il bouge rarement, les gens utilisent souvent son corps robuste comme table de fortune pour poser boissons et collations.
 
+<img src="https://github.com/L-Antre-des-Loutres/Cobblemon-RLM/wiki/images/probopass-rlm.png" alt="Tarinorme" width="300">
+
 |  |  |
 | --- | --- |
 | **Type** | Roche / Fée |

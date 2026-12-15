@@ -2,6 +2,8 @@
 
 > Une faible statique crépite dans le duvet de ce Tiplouf et lui hérisse les plumes dès qu'un orage approche. Bien trop fier pour s'abriter, il se dandine sous l'averse et toise les nuages, même si le premier coup de tonnerre le fait généralement détaler.
 
+<img src="https://github.com/L-Antre-des-Loutres/Cobblemon-RLM/wiki/images/piplup-rlm.png" alt="Tiplouf" width="300">
+
 |  |  |
 | --- | --- |
 | **Type** | Eau |

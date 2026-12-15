@@ -2,6 +2,8 @@
 
 > Doté d'une imagination débordante, ce Héliatronc prétend avoir vaincu Kyogre en duel, forçant le titan à se cacher dans une grotte sous-marine depuis lors. Étrangement, aucune preuve n'a été trouvée.
 
+<img src="https://github.com/L-Antre-des-Loutres/Cobblemon-RLM/wiki/images/sunflora-ocean.png" alt="Héliatronc (Océan)" width="300">
+
 |  |  |
 | --- | --- |
 | **Type** | Plante / Eau |

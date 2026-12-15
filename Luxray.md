@@ -2,6 +2,8 @@
 
 > Adapté aux sommets gelés, ce Luxray de type Glace maintient une attitude froide et distante. Bien qu'il rejoigne rarement le reste de sa tribu, il n'est jamais vraiment loin, surveillant les Lixy et les Luxio depuis les crêtes enneigées.
 
+<img src="https://github.com/L-Antre-des-Loutres/Cobblemon-RLM/wiki/images/luxray-rlm.png" alt="Luxray" width="300">
+
 |  |  |
 | --- | --- |
 | **Type** | Glace |

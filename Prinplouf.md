@@ -2,6 +2,8 @@
 
 > Très irritable et orgueilleux, ce Prinplouf est un combattant téméraire. Il recherche les orages pour recharger ses ailes, mais finit souvent par perdre connaissance sous la puissance des éclairs.
 
+<img src="https://github.com/L-Antre-des-Loutres/Cobblemon-RLM/wiki/images/prinplup-rlm.png" alt="Prinplouf" width="300">
+
 |  |  |
 | --- | --- |
 | **Type** | Eau |
