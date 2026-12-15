@@ -7,7 +7,7 @@
 | **Type** | Fée / Dragon |
 | **Talent** | Agitation, Sérénité |
 | **Talent caché** | Chanceux |
-| **Évolution** | [[Togetic RLM]] avec 160 de bonheur |
+| **Évolution** | [[Togetic]] avec 160 de bonheur |
 | **Taille / Poids** | 0,03 m / 0,15 kg |
 
 ## Stats

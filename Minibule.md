@@ -8,8 +8,8 @@
 | **Talent** | Hyper Cutter, Intimidation |
 | **Talent caché** | Sans Limite |
 | **Évolution** | Mysdibule (forme normale) au niveau 15 |
-| **Évolution** | [[Mysdibule RLM (Poison)]] en tenant Orbe Toxique |
-| **Évolution** | [[Mysdibule RLM (Dragon)]] au niveau 40 |
+| **Évolution** | [[Mysdibule (Poison)]] en tenant Orbe Toxique |
+| **Évolution** | [[Mysdibule (Dragon)]] au niveau 40 |
 | **Taille / Poids** | 0,1 m / 2,5 kg |
 | **Sur l'épaule** | Oui |
 

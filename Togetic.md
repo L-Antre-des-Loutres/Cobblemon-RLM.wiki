@@ -7,8 +7,8 @@
 | **Type** | Fée / Dragon |
 | **Talent** | Agitation, Sérénité |
 | **Talent caché** | Chanceux |
-| **Pré-évolution** | [[Togepi RLM]] |
-| **Évolution** | [[Togekiss RLM]] avec Pierre Éclat |
+| **Pré-évolution** | [[Togepi]] |
+| **Évolution** | [[Togekiss]] avec Pierre Éclat |
 | **Taille / Poids** | 0,06 m / 0,32 kg |
 
 ## Stats

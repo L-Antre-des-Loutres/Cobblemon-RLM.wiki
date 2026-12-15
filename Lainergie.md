@@ -7,8 +7,8 @@
 | **Type** | Électrik / Spectre |
 | **Talent** | Statik, Infiltration |
 | **Talent caché** | Marque Ombre |
-| **Pré-évolution** | [[Wattouat RLM]] |
-| **Évolution** | [[Pharamp RLM]] au niveau 30 |
+| **Pré-évolution** | [[Wattouat]] |
+| **Évolution** | [[Pharamp]] au niveau 30 |
 | **Taille / Poids** | 0,8 m / 13,3 kg |
 
 ## Stats

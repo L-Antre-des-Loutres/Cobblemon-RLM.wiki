@@ -1,34 +1,33 @@
 <!-- Page générée automatiquement : les modifications faites ici seront perdues. -->
 
-> En raison de changements environnementaux, ce Lixy a dû s'adapter au froid. Il est connu pour être extrêmement timide et réservé, préférant rester caché et fuir devant le danger.
+> Protecteur vigilant, Luxio utilise sa vision nocturne exceptionnelle pour chasser sous le couvert de l'obscurité. Pendant la journée, sa nature féroce s'adoucit et on peut le voir s'entraîner joyeusement avec les jeunes Lixy de sa meute.
 
 |  |  |
 | --- | --- |
 | **Type** | Glace |
 | **Talent** | Chasse-Neige, Intimidation |
 | **Talent caché** | Cran |
-| **Évolution** | [[Luxio RLM]] au niveau 15 |
-| **Taille / Poids** | 0,5 m / 9,5 kg |
-| **Sur l'épaule** | Oui |
+| **Pré-évolution** | [[Lixy]] |
+| **Évolution** | [[Luxray]] au niveau 30 |
+| **Taille / Poids** | 0,9 m / 30,5 kg |
 
 ## Stats
 
 | Stat | Base | EV donnés |
 | --- | --- | --- |
-| PV | 45 | - |
-| Attaque | 75 | +1 |
-| Défense | 34 | - |
-| Attaque Spéciale | 30 | - |
-| Défense Spéciale | 34 | - |
-| Vitesse | 45 | - |
-| **Total** | **263** |  |
+| PV | 60 | - |
+| Attaque | 95 | +2 |
+| Défense | 49 | - |
+| Attaque Spéciale | 50 | - |
+| Défense Spéciale | 49 | - |
+| Vitesse | 60 | - |
+| **Total** | **363** |  |
 
 ## Apparitions
 
 | Méthode | Rareté | Niveaux | Poids | Biomes |
 | --- | --- | --- | --- | --- |
-| Sauvage, au sol | Peu commun | 3 à 15 | 8 | biomes gelés |
-| Sauvage, au sol | Commun | 3 à 15 | 8 | forêts enneigées, taïgas enneigées |
+| Sauvage, au sol | Rare | 15 à 25 | 8 | biomes gelés |
 
 ## Attaques
 

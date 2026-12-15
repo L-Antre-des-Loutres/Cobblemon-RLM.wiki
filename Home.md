@@ -4,21 +4,21 @@ Cobblemon RLM ajoute à Cobblemon les formes régionales, les Fakemons et les M�
 
 ## Famille Germignon
 
-| [[Germignon RLM]] | [[Macronium RLM]] | [[Méganium RLM]] |
+| [[Germignon]] | [[Macronium]] | [[Méganium]] |
 | :---: | :---: | :---: |
 |  |  |  |
 | Plante | Plante | Plante / Acier |
 
 ## Famille Feunnec
 
-| [[Feunnec RLM]] | [[Roussil RLM]] | [[Goupelin RLM]] |
+| [[Feunnec]] | [[Roussil]] | [[Goupelin]] |
 | :---: | :---: | :---: |
 |  |  |  |
 | Feu / Fée | Feu / Fée | Feu / Fée |
 
 ## Famille Carapuce
 
-| [[Carapuce RLM]] | [[Carabaffe RLM]] | [[Tortank RLM]] |
+| [[Carapuce]] | [[Carabaffe]] | [[Tortank]] |
 | :---: | :---: | :---: |
 |  |  |  |
 | Eau | Eau | Eau / Vol |
@@ -39,7 +39,7 @@ Cobblemon RLM ajoute à Cobblemon les formes régionales, les Fakemons et les M�
 
 ## Famille Lixy
 
-| [[Lixy RLM]] | [[Luxio RLM]] | [[Luxray RLM]] |
+| [[Lixy]] | [[Luxio]] | [[Luxray]] |
 | :---: | :---: | :---: |
 |  |  |  |
 | Glace | Glace | Glace |
@@ -53,35 +53,35 @@ Cobblemon RLM ajoute à Cobblemon les formes régionales, les Fakemons et les M�
 
 ## Famille Ningale
 
-| [[Ningale RLM]] | [[Ninjask RLM]] | [[Munja RLM]] |
+| [[Ningale]] | [[Ninjask]] | [[Munja]] |
 | :---: | :---: | :---: |
 |  |  |  |
 | Insecte / Eau | Eau / Vol | Eau / Roche |
 
 ## Famille Héliatronc
 
-| [[Héliatronc RLM (Ciel)]] | [[Héliatronc RLM (Océan)]] | [[Héliatronc RLM (Volcan)]] |
+| [[Héliatronc (Ciel)]] | [[Héliatronc (Océan)]] | [[Héliatronc (Volcan)]] |
 | :---: | :---: | :---: |
 |  |  |  |
 | Plante / Vol | Plante / Eau | Plante / Feu |
 
 ## Famille Tarinor
 
-| [[Tarinor RLM]] | [[Tarinorme RLM]] |
+| [[Tarinor]] | [[Tarinorme]] |
 | :---: | :---: |
 |  |  |
 | Roche / Fée | Roche / Fée |
 
 ## Famille Minibule
 
-| [[Minibule]] | [[Mysdibule RLM (Poison)]] | [[Mysdibule RLM (Dragon)]] |
+| [[Minibule]] | [[Mysdibule (Poison)]] | [[Mysdibule (Dragon)]] |
 | :---: | :---: | :---: |
 |  |  |  |
 | Fée | Poison / Fée | Dragon / Fée |
 
 ## Famille Tiplouf
 
-| [[Tiplouf RLM]] | [[Prinplouf RLM]] | [[Pingoléon RLM]] |
+| [[Tiplouf]] | [[Prinplouf]] | [[Pingoléon]] |
 | :---: | :---: | :---: |
 |  |  |  |
 | Eau | Eau | Eau / Électrik |
@@ -95,28 +95,28 @@ Cobblemon RLM ajoute à Cobblemon les formes régionales, les Fakemons et les M�
 
 ## Famille Wattouat
 
-| [[Wattouat RLM]] | [[Lainergie RLM]] | [[Pharamp RLM]] |
+| [[Wattouat]] | [[Lainergie]] | [[Pharamp]] |
 | :---: | :---: | :---: |
 |  |  |  |
 | Électrik / Spectre | Électrik / Spectre | Électrik / Spectre |
 
 ## Famille Togepi
 
-| [[Togepi RLM]] | [[Togetic RLM]] | [[Togekiss RLM]] |
+| [[Togepi]] | [[Togetic]] | [[Togekiss]] |
 | :---: | :---: | :---: |
 |  |  |  |
 | Fée / Dragon | Fée / Dragon | Fée / Dragon |
 
 ## Famille Spiritomb
 
-| [[Spiritomb RLM]] |
+| [[Spiritomb]] |
 | :---: |
 |  |
 | Feu / Ténèbres |
 
 ## Famille Coupenotte
 
-| [[Coupenotte RLM]] | [[Incisache RLM]] | [[Tranchodon RLM]] |
+| [[Coupenotte]] | [[Incisache]] | [[Tranchodon]] |
 | :---: | :---: | :---: |
 |  |  |  |
 | Dragon / Normal | Dragon / Normal | Dragon / Poison |

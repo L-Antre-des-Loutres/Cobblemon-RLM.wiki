@@ -6,7 +6,7 @@
 | --- | --- |
 | **Type** | Fée / Dragon |
 | **Talent** | **Dragonate** ([[Talents]]) |
-| **Pré-évolution** | [[Togetic RLM]] |
+| **Pré-évolution** | [[Togetic]] |
 | **Taille / Poids** | 1,5 m / 38 kg |
 | **Monture** | Oui |
 

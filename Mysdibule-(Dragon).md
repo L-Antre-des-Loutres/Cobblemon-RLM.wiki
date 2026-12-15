@@ -36,7 +36,7 @@
 
 |  |  |
 | --- | --- |
-| **Nom** | Méga-Mysdibule RLM (Dragon) |
+| **Nom** | Méga-Mysdibule (Dragon) |
 | **Type** | Dragon / Fée |
 | **Talent** | **Mystiforce** ([[Talents]]) |
 | **Méga-Gemme** | Mysdibulite RLM (Dragon) |

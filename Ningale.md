@@ -7,7 +7,7 @@
 | **Type** | Insecte / Eau |
 | **Talent** | Œil Composé |
 | **Talent caché** | Fuite |
-| **Évolution** | [[Ninjask RLM]] au niveau 20 |
+| **Évolution** | [[Ninjask]] au niveau 20 |
 | **Taille / Poids** | 0,5 m / 5,5 kg |
 
 ## Stats

@@ -7,7 +7,7 @@
 | **Type** | Eau / Électrik |
 | **Talent** | Créa-Élec, Glissade |
 | **Talent caché** | Sans Limite |
-| **Pré-évolution** | [[Prinplouf RLM]] |
+| **Pré-évolution** | [[Prinplouf]] |
 | **Taille / Poids** | 1,9 m / 74,5 kg |
 
 ## Stats

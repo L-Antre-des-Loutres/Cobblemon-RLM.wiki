@@ -1,33 +1,33 @@
 <!-- Page générée automatiquement : les modifications faites ici seront perdues. -->
 
-> Carabaffe est un rêveur persistant, souvent trouvé en train de pratiquer des manœuvres aériennes en sautant dans les courants ascendants. Ses oreilles-ailes ne lui permettent que de planer brièvement, mais il reste déterminé.
+> Ce Carapuce passe ses journées sur les falaises battues par les vents plutôt que dans l'eau calme, inclinant sa carapace dans les courants ascendants pour se laisser bousculer par les rafales. Il ne plane pas encore, mais il se dirige déjà avec sa queue à chaque chute, et chaque culbute lui en apprend un peu plus sur l'air.
 
 |  |  |
 | --- | --- |
 | **Type** | Eau |
 | **Talent** | Torrent |
 | **Talent caché** | Cuvette |
-| **Pré-évolution** | [[Carapuce RLM]] |
-| **Évolution** | [[Tortank RLM]] au niveau 36 |
-| **Taille / Poids** | 1 m / 22,5 kg |
+| **Évolution** | [[Carabaffe]] au niveau 16 |
+| **Taille / Poids** | 0,5 m / 9 kg |
+| **Sur l'épaule** | Oui |
 
 ## Stats
 
 | Stat | Base | EV donnés |
 | --- | --- | --- |
-| PV | 59 | - |
-| Attaque | 63 | - |
-| Défense | 80 | +1 |
-| Attaque Spéciale | 65 | - |
-| Défense Spéciale | 80 | +1 |
-| Vitesse | 58 | - |
-| **Total** | **405** |  |
+| PV | 44 | - |
+| Attaque | 48 | - |
+| Défense | 65 | +1 |
+| Attaque Spéciale | 50 | - |
+| Défense Spéciale | 64 | - |
+| Vitesse | 43 | - |
+| **Total** | **314** |  |
 
 ## Apparitions
 
 | Méthode | Rareté | Niveaux | Poids | Biomes |
 | --- | --- | --- | --- | --- |
-| Sauvage, au sol | Ultra-rare | 20 à 36 | 3,6 | plages, océans |
+| Sauvage, au sol | Ultra-rare | 5 à 20 | 8 | plages, océans |
 
 ## Attaques
 
@@ -36,19 +36,18 @@
 | 1 | Charge |
 | 1 | Mimi-Queue |
 | 1 | Écume |
-| 1 | Repli |
-| 1 | Pistolet à O |
-| 1 | Coud'Krâne |
+| 3 | Pistolet à O |
+| 6 | Repli |
 | 9 | Tour Rapide |
 | 12 | Morsure |
 | 15 | Vibraqua |
-| 20 | Abri |
-| 25 | Danse Pluie |
-| 30 | Hydro-Queue |
-| 35 | Exuviation |
-| 40 | Mur de Fer |
-| 45 | Hydrocanon |
-| 50 | Aquatacle |
+| 18 | Abri |
+| 21 | Danse Pluie |
+| 24 | Hydro-Queue |
+| 27 | Exuviation |
+| 30 | Mur de Fer |
+| 33 | Hydrocanon |
+| 36 | Coud'Krâne |
 
 <details>
 <summary>Par reproduction (13)</summary>

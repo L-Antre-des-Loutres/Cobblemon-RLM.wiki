@@ -7,7 +7,7 @@
 | **Type** | Électrik / Spectre |
 | **Talent** | Statik, Infiltration |
 | **Talent caché** | Marque Ombre |
-| **Évolution** | [[Lainergie RLM]] au niveau 15 |
+| **Évolution** | [[Lainergie]] au niveau 15 |
 | **Taille / Poids** | 0,6 m / 7,8 kg |
 
 ## Stats

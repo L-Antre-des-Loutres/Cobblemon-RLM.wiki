@@ -7,7 +7,7 @@
 | **Type** | Eau / Vol |
 | **Talent** | **Trombe Marine** ([[Talents]]) |
 | **Talent caché** | Tête de Roc |
-| **Pré-évolution** | [[Carabaffe RLM]] |
+| **Pré-évolution** | [[Carabaffe]] |
 | **Taille / Poids** | 0,2 m / 7,55 kg |
 | **Monture** | Oui |
 

@@ -36,7 +36,7 @@
 
 |  |  |
 | --- | --- |
-| **Nom** | Méga-Mysdibule RLM (Poison) |
+| **Nom** | Méga-Mysdibule (Poison) |
 | **Type** | Poison / Fée |
 | **Talent** | **Armure Venimeuse** ([[Talents]]) |
 | **Méga-Gemme** | Mysdibulite RLM (Poison) |

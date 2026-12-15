@@ -5,7 +5,7 @@ Les Méga-Évolutions nécessitent [Cobblemon: Mega Showdown](https://modrinth.c
 | Pokémon | Type | Talent | Méga-Gemme |
 | --- | --- | --- | --- |
 | Méga-Guerriek ([[Guerriek]]) | Insecte / Dragon | Dragonate | Guerriekite |
-| Méga-Mysdibule RLM (Poison) ([[Mysdibule RLM (Poison)]]) | Poison / Fée | Armure Venimeuse | Mysdibulite RLM (Poison) |
-| Méga-Mysdibule RLM (Dragon) ([[Mysdibule RLM (Dragon)]]) | Dragon / Fée | Mystiforce | Mysdibulite RLM (Dragon) |
+| Méga-Mysdibule (Poison) ([[Mysdibule (Poison)]]) | Poison / Fée | Armure Venimeuse | Mysdibulite RLM (Poison) |
+| Méga-Mysdibule (Dragon) ([[Mysdibule (Dragon)]]) | Dragon / Fée | Mystiforce | Mysdibulite RLM (Dragon) |
 | Méga-Flammiko ([[Flammiko]]) | Feu / Électrik | Simple | Flammikite |
-| Méga-Pharamp RLM ([[Pharamp RLM]]) | Électrik / Feu | Marque Ombre | Pharampite RLM |
+| Méga-Pharamp ([[Pharamp]]) | Électrik / Feu | Marque Ombre | Pharampite RLM |

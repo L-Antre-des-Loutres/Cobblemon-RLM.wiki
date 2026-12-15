@@ -6,7 +6,7 @@
 | --- | --- |
 | **Type** | Dragon / Poison |
 | **Talent** | **Venincisif** ([[Talents]]) |
-| **Pré-évolution** | [[Incisache RLM]] |
+| **Pré-évolution** | [[Incisache]] |
 | **Taille / Poids** | 1,8 m / 105,5 kg |
 
 ## Stats

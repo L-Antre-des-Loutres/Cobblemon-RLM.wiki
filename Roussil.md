@@ -7,8 +7,8 @@
 | **Type** | Feu / Fée |
 | **Talent** | Brasier |
 | **Talent caché** | Magicien |
-| **Pré-évolution** | [[Feunnec RLM]] |
-| **Évolution** | [[Goupelin RLM]] au niveau 36 |
+| **Pré-évolution** | [[Feunnec]] |
+| **Évolution** | [[Goupelin]] au niveau 36 |
 | **Taille / Poids** | 0,1 m / 1,45 kg |
 
 ## Stats

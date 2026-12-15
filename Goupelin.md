@@ -7,7 +7,7 @@
 | **Type** | Feu / Fée |
 | **Talent** | **Psycho-Prio** ([[Talents]]) |
 | **Talent caché** | Créa-Brume |
-| **Pré-évolution** | [[Roussil RLM]] |
+| **Pré-évolution** | [[Roussil]] |
 | **Taille / Poids** | 1,9 m / 74,5 kg |
 
 ## Stats

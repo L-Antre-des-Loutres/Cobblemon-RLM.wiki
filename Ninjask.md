@@ -7,7 +7,7 @@
 | **Type** | Eau / Vol |
 | **Talent** | Turbo, Infiltration |
 | **Talent caché** | Glissade |
-| **Pré-évolution** | [[Ningale RLM]] |
+| **Pré-évolution** | [[Ningale]] |
 | **Taille / Poids** | 0,8 m / 12 kg |
 
 ## Stats

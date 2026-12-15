@@ -7,7 +7,7 @@
 | **Type** | Feu / Fée |
 | **Talent** | Brasier |
 | **Talent caché** | Magicien |
-| **Évolution** | [[Roussil RLM]] au niveau 16 |
+| **Évolution** | [[Roussil]] au niveau 16 |
 | **Taille / Poids** | 0,04 m / 0,94 kg |
 
 ## Stats

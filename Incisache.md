@@ -7,8 +7,8 @@
 | **Type** | Dragon / Normal |
 | **Talent** | Rivalité, Brise Moule |
 | **Talent caché** | Tension |
-| **Pré-évolution** | [[Coupenotte RLM]] |
-| **Évolution** | [[Tranchodon RLM]] au niveau 48 et en tenant Orbe Toxique |
+| **Pré-évolution** | [[Coupenotte]] |
+| **Évolution** | [[Tranchodon]] au niveau 48 et en tenant Orbe Toxique |
 | **Taille / Poids** | 1 m / 36 kg |
 
 ## Stats

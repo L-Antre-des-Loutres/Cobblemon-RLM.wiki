@@ -6,7 +6,7 @@
 | --- | --- |
 | **Type** | Eau / Roche |
 | **Talent** | **Garde Émoussée** ([[Talents]]) |
-| **Pré-évolution** | [[Ningale RLM]] |
+| **Pré-évolution** | [[Ningale]] |
 | **Taille / Poids** | 0,8 m / 1,2 kg |
 
 ## Stats

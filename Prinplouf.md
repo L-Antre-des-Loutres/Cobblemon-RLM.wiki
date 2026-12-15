@@ -7,8 +7,8 @@
 | **Type** | Eau |
 | **Talent** | Torrent |
 | **Talent caché** | Battant |
-| **Pré-évolution** | [[Tiplouf RLM]] |
-| **Évolution** | [[Pingoléon RLM]] au niveau 36 |
+| **Pré-évolution** | [[Tiplouf]] |
+| **Évolution** | [[Pingoléon]] au niveau 36 |
 | **Taille / Poids** | 0,8 m / 23 kg |
 
 ## Stats

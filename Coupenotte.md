@@ -7,7 +7,7 @@
 | **Type** | Dragon / Normal |
 | **Talent** | Rivalité, Brise Moule |
 | **Talent caché** | Tension |
-| **Évolution** | [[Incisache RLM]] au niveau 38 |
+| **Évolution** | [[Incisache]] au niveau 38 |
 | **Taille / Poids** | 0,6 m / 18 kg |
 
 ## Stats

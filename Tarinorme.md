@@ -7,7 +7,7 @@
 | **Type** | Roche / Fée |
 | **Talent** | Fermeté, Inconscient |
 | **Talent caché** | Contestation |
-| **Pré-évolution** | [[Tarinor RLM]] |
+| **Pré-évolution** | [[Tarinor]] |
 | **Taille / Poids** | 0,14 m / 34 kg |
 
 ## Stats

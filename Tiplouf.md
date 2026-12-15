@@ -7,7 +7,7 @@
 | **Type** | Eau |
 | **Talent** | Torrent |
 | **Talent caché** | Battant |
-| **Évolution** | [[Prinplouf RLM]] au niveau 16 |
+| **Évolution** | [[Prinplouf]] au niveau 16 |
 | **Taille / Poids** | 0,4 m / 5,2 kg |
 
 ## Stats

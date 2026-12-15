@@ -7,8 +7,8 @@
 | **Type** | Plante |
 | **Talent** | Engrais |
 | **Talent caché** | Feuille Garde |
-| **Pré-évolution** | [[Germignon RLM]] |
-| **Évolution** | [[Méganium RLM]] au niveau 32 |
+| **Pré-évolution** | [[Germignon]] |
+| **Évolution** | [[Méganium]] au niveau 32 |
 | **Taille / Poids** | 1,2 m / 15,8 kg |
 
 ## Stats

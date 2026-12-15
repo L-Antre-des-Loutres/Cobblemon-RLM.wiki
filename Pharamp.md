@@ -7,7 +7,7 @@
 | **Type** | Électrik / Spectre |
 | **Talent** | Corps Maudit, Statik |
 | **Talent caché** | Marque Ombre |
-| **Pré-évolution** | [[Lainergie RLM]] |
+| **Pré-évolution** | [[Lainergie]] |
 | **Taille / Poids** | 1,4 m / 61,5 kg |
 
 ## Stats
@@ -35,7 +35,7 @@
 
 |  |  |
 | --- | --- |
-| **Nom** | Méga-Pharamp RLM |
+| **Nom** | Méga-Pharamp |
 | **Type** | Électrik / Feu |
 | **Talent** | Marque Ombre |
 | **Méga-Gemme** | Pharampite RLM |

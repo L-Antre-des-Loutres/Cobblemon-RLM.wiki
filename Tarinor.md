@@ -7,7 +7,7 @@
 | **Type** | Roche / Fée |
 | **Talent** | Fermeté, Inconscient |
 | **Talent caché** | Contestation |
-| **Évolution** | [[Tarinorme RLM]] avec Pierre Eau |
+| **Évolution** | [[Tarinorme]] avec Pierre Eau |
 | **Taille / Poids** | 0,12 m / 9 kg |
 
 ## Stats

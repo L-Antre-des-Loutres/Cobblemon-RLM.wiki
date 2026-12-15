@@ -1,33 +1,34 @@
 <!-- Page générée automatiquement : les modifications faites ici seront perdues. -->
 
-> Adapté aux sommets gelés, ce Luxray de type Glace maintient une attitude froide et distante. Bien qu'il rejoigne rarement le reste de sa tribu, il n'est jamais vraiment loin, surveillant les Lixy et les Luxio depuis les crêtes enneigées.
+> En raison de changements environnementaux, ce Lixy a dû s'adapter au froid. Il est connu pour être extrêmement timide et réservé, préférant rester caché et fuir devant le danger.
 
 |  |  |
 | --- | --- |
 | **Type** | Glace |
 | **Talent** | Chasse-Neige, Intimidation |
 | **Talent caché** | Cran |
-| **Pré-évolution** | [[Luxio RLM]] |
-| **Taille / Poids** | 1,4 m / 42 kg |
+| **Évolution** | [[Luxio]] au niveau 15 |
+| **Taille / Poids** | 0,5 m / 9,5 kg |
+| **Sur l'épaule** | Oui |
 
 ## Stats
 
 | Stat | Base | EV donnés |
 | --- | --- | --- |
-| PV | 84 | - |
-| Attaque | 130 | +3 |
-| Défense | 70 | - |
-| Attaque Spéciale | 75 | - |
-| Défense Spéciale | 74 | - |
-| Vitesse | 90 | - |
-| **Total** | **523** |  |
+| PV | 45 | - |
+| Attaque | 75 | +1 |
+| Défense | 34 | - |
+| Attaque Spéciale | 30 | - |
+| Défense Spéciale | 34 | - |
+| Vitesse | 45 | - |
+| **Total** | **263** |  |
 
 ## Apparitions
 
 | Méthode | Rareté | Niveaux | Poids | Biomes |
 | --- | --- | --- | --- | --- |
-| Sauvage, au sol | Peu commun | 15 à 25 | 8 | forêts enneigées, taïgas enneigées |
-| Sauvage, au sol | Ultra-rare | 30 à 60 | 12 | forêts enneigées, taïgas enneigées |
+| Sauvage, au sol | Peu commun | 3 à 15 | 8 | biomes gelés |
+| Sauvage, au sol | Commun | 3 à 15 | 8 | forêts enneigées, taïgas enneigées |
 
 ## Attaques
 

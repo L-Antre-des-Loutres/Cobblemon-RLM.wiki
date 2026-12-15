@@ -7,7 +7,7 @@
 | **Type** | Plante / Acier |
 | **Talent** | **Rempart Floracier** ([[Talents]]), Métallo-Garde |
 | **Talent caché** | Créa-Herbe |
-| **Pré-évolution** | [[Macronium RLM]] |
+| **Pré-évolution** | [[Macronium]] |
 | **Taille / Poids** | 1,8 m / 300 kg |
 
 ## Stats

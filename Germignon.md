@@ -7,7 +7,7 @@
 | **Type** | Plante |
 | **Talent** | Engrais |
 | **Talent caché** | Feuille Garde |
-| **Évolution** | [[Macronium RLM]] au niveau 16 |
+| **Évolution** | [[Macronium]] au niveau 16 |
 | **Taille / Poids** | 0,9 m / 6,4 kg |
 
 ## Stats
