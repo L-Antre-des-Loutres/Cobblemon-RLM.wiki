@@ -1,5 +1,7 @@
 <!-- Page générée automatiquement : les modifications faites ici seront perdues. -->
 
+[🇬🇧 English](https://github.com/L-Antre-des-Loutres/Cobblemon-RLM/wiki/Flammiko-(EN))
+
 > Toujours perdu et incapable de se tenir correctement, les scientifiques n'ont pas encore découvert le miracle derrière la survie de cette espèce. Malgré ses pensées limitées, Flammiko est incroyablement amical et ferait n'importe quoi pour protéger ses amis.
 
 <img src="https://github.com/L-Antre-des-Loutres/Cobblemon-RLM/wiki/images/flammiko.png" alt="Flammiko" width="300">

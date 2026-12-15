@@ -1,5 +1,7 @@
 <!-- Page générée automatiquement : les modifications faites ici seront perdues. -->
 
+[🇬🇧 English](https://github.com/L-Antre-des-Loutres/Cobblemon-RLM/wiki/Flaaffy-(EN))
+
 > En évoluant, sa peau devient d'un noir livide et sa laine commence à se dissiper en une brume spectrale. Lainergie est connu pour hanter les centrales électriques, se nourrissant d'électricité pour maintenir sa forme physique. Ceux qui touchent son pelage ressentent un frisson surnaturel engourdissant.
 
 <img src="https://github.com/L-Antre-des-Loutres/Cobblemon-RLM/wiki/images/flaaffy-rlm.png" alt="Lainergie" width="300">

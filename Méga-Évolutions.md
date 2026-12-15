@@ -1,5 +1,7 @@
 <!-- Page générée automatiquement : les modifications faites ici seront perdues. -->
 
+[🇬🇧 English](https://github.com/L-Antre-des-Loutres/Cobblemon-RLM/wiki/Mega-Evolutions-(EN))
+
 Les Méga-Évolutions nécessitent [Cobblemon: Mega Showdown](https://modrinth.com/mod/cobblemon-mega-showdown). Les formes régionales et les Fakemons restent utilisables sans lui.
 
 | Pokémon | Type | Talent | Méga-Gemme |

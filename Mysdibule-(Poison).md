@@ -1,5 +1,7 @@
 <!-- Page générée automatiquement : les modifications faites ici seront perdues. -->
 
+[🇬🇧 English](https://github.com/L-Antre-des-Loutres/Cobblemon-RLM/wiki/Mawile-(Poison)-(EN))
+
 > Cette forme de Mysdibule a été empoisonnée alors qu’elle n’était encore qu’un Minibule. Depuis, une aura toxique émane en permanence de son chignon, dissuadant quiconque de l’approcher. Pour contenir cette malédiction, il canalise ses pouvoirs magiques. Bien que cela atténue les effets du poison, cet effort lui demande une énergie considérable.
 
 <img src="https://github.com/L-Antre-des-Loutres/Cobblemon-RLM/wiki/images/mawile-poison.png" alt="Mysdibule (Poison)" width="300">

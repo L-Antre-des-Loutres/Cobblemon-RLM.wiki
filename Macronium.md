@@ -1,5 +1,7 @@
 <!-- Page générée automatiquement : les modifications faites ici seront perdues. -->
 
+[🇬🇧 English](https://github.com/L-Antre-des-Loutres/Cobblemon-RLM/wiki/Bayleef-(EN))
+
 > Bien plus territorial que son homologue de Johto, ce Macronium est un maître de l'embuscade. Il se cache dans les buissons denses pour lancer des attaques surprises sur quiconque ose pénétrer sur son domaine.
 
 <img src="https://github.com/L-Antre-des-Loutres/Cobblemon-RLM/wiki/images/bayleef-rlm.png" alt="Macronium" width="300">

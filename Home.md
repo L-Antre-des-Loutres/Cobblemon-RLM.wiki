@@ -1,5 +1,7 @@
 <!-- Page générée automatiquement : les modifications faites ici seront perdues. -->
 
+[🇬🇧 English](https://github.com/L-Antre-des-Loutres/Cobblemon-RLM/wiki/Home-(EN))
+
 Cobblemon RLM ajoute à Cobblemon les formes régionales, les Fakemons et les Méga-Évolutions du Royaume de Loutre Mer.
 
 ## Famille Germignon

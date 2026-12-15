@@ -1,5 +1,7 @@
 <!-- Page générée automatiquement : les modifications faites ici seront perdues. -->
 
+[🇬🇧 English](https://github.com/L-Antre-des-Loutres/Cobblemon-RLM/wiki/Blastoise-(EN))
+
 > Adapté à la mobilité aérienne, cette variante utilise ses canons massifs comme des propulseurs à réaction. Il s'élance dans les airs avec une force explosive, devenant un projectile vivant. Une fois en vol, il fait preuve d'une grâce surprenante, naviguant au gré des vents en inclinant ses oreilles et sa queue.
 
 <img src="https://github.com/L-Antre-des-Loutres/Cobblemon-RLM/wiki/images/blastoise-rlm.png" alt="Tortank" width="300">

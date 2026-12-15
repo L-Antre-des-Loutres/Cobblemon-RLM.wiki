@@ -1,5 +1,7 @@
 <!-- Page générée automatiquement : les modifications faites ici seront perdues. -->
 
+[🇬🇧 English](https://github.com/L-Antre-des-Loutres/Cobblemon-RLM/wiki/Togepi-(EN))
+
 > Contrairement au Togepi paisible de Johto, cette variante est attirée par les lieux de puissance draconique ancestrale. Elle absorbe de l'énergie draconique brute à travers les fissures de sa coquille, se nourrissant des lignes de force enfouies dans la terre. Sa bonne humeur cache une énergie sauvage et bouillonnante qu'il n'a pas encore appris à contrôler.
 
 <img src="https://github.com/L-Antre-des-Loutres/Cobblemon-RLM/wiki/images/togepi-rlm.png" alt="Togepi" width="300">

@@ -1,5 +1,7 @@
 <!-- Page générée automatiquement : les modifications faites ici seront perdues. -->
 
+[🇬🇧 English](https://github.com/L-Antre-des-Loutres/Cobblemon-RLM/wiki/Apheos-(EN))
+
 > Animé par une ambition brûlante, Apheos s'efforce de devenir un gardien comme son évolution. Cependant, sa petite taille et son manque de puissance le poussent souvent à relever des défis qu'il ne peut pas encore surmonter.
 
 <img src="https://github.com/L-Antre-des-Loutres/Cobblemon-RLM/wiki/images/apheos.png" alt="Apheos" width="300">

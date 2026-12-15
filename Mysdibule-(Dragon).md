@@ -1,5 +1,7 @@
 <!-- Page générée automatiquement : les modifications faites ici seront perdues. -->
 
+[🇬🇧 English](https://github.com/L-Antre-des-Loutres/Cobblemon-RLM/wiki/Mawile-(Dragon)-(EN))
+
 > Grâce à un entraînement rigoureux, ce Mysdibule ne possède plus une simple mâchoire derrière la tête, mais un véritable dragon capable de déchaîner des attaques dévastatrices. Sa force imposante lui confère un tempérament fier et inébranlable.
 
 <img src="https://github.com/L-Antre-des-Loutres/Cobblemon-RLM/wiki/images/mawile-dragon.png" alt="Mysdibule (Dragon)" width="300">

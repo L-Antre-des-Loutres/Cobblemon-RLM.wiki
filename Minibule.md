@@ -1,5 +1,7 @@
 <!-- Page générée automatiquement : les modifications faites ici seront perdues. -->
 
+[🇬🇧 English](https://github.com/L-Antre-des-Loutres/Cobblemon-RLM/wiki/Smowile-(EN))
+
 > Ce Pokémon adorable est d’une grande timidité et se cache au moindre signe de présence. Bien qu’il paraisse fragile, il possède un potentiel insoupçonné et attend le Dresseur capable de le révéler.
 
 <img src="https://github.com/L-Antre-des-Loutres/Cobblemon-RLM/wiki/images/smowile.png" alt="Minibule" width="300">

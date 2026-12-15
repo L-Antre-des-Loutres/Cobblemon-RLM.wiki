@@ -1,5 +1,7 @@
 <!-- Page générée automatiquement : les modifications faites ici seront perdues. -->
 
+[🇬🇧 English](https://github.com/L-Antre-des-Loutres/Cobblemon-RLM/wiki/Sunflora-(Volcan)-(EN))
+
 > Étonnamment, ce Héliatronc se croit être le meilleur ami de Groudon, affirmant avoir combattu Kyogre aux côtés du titan légendaire. Étrangement, aucune preuve n'a jamais été trouvée.
 
 <img src="https://github.com/L-Antre-des-Loutres/Cobblemon-RLM/wiki/images/sunflora-volcan.png" alt="Héliatronc (Volcan)" width="300">

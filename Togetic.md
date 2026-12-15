@@ -1,5 +1,7 @@
 <!-- Page générée automatiquement : les modifications faites ici seront perdues. -->
 
+[🇬🇧 English](https://github.com/L-Antre-des-Loutres/Cobblemon-RLM/wiki/Togetic-(EN))
+
 > Ayant abandonné l'énergie féerique pure qui le définissait autrefois, ce Togetic canalise désormais un mélange volatil de force draconique et magique. Il ne recherche plus les gens heureux, mais rôde plutôt près des anciens repaires de dragons pour se nourrir de leur pouvoir résiduel. Ceux qui l'approchent ressentent une charge électrostatique qui fait se dresser leurs cheveux.
 
 <img src="https://github.com/L-Antre-des-Loutres/Cobblemon-RLM/wiki/images/togetic-rlm.png" alt="Togetic" width="300">

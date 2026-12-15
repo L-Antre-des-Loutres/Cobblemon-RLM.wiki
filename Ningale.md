@@ -1,5 +1,7 @@
 <!-- Page générée automatiquement : les modifications faites ici seront perdues. -->
 
+[🇬🇧 English](https://github.com/L-Antre-des-Loutres/Cobblemon-RLM/wiki/Nincada-(EN))
+
 > Contrairement à ses cousins montagnards, ce Ningale vit près des berges. Ses pattes spécialisées lui permettent de trotter occasionnellement à la surface de l'eau pour échapper aux prédateurs. On le voit souvent filtrer de petites particules au bord de l'eau.
 
 <img src="https://github.com/L-Antre-des-Loutres/Cobblemon-RLM/wiki/images/nincada-rlm.png" alt="Ningale" width="300">

@@ -1,5 +1,7 @@
 <!-- Page générée automatiquement : les modifications faites ici seront perdues. -->
 
+[🇬🇧 English](https://github.com/L-Antre-des-Loutres/Cobblemon-RLM/wiki/Sunflora-(Ciel)-(EN))
+
 > Ce Héliatronc insinue avec assurance qu'il était autrefois le maître de Rayquaza, affirmant avoir tout appris au Pokémon légendaire. Étrangement, aucune preuve de cela n'a jamais été trouvée.
 
 <img src="https://github.com/L-Antre-des-Loutres/Cobblemon-RLM/wiki/images/sunflora-ciel.png" alt="Héliatronc (Ciel)" width="300">

@@ -1,5 +1,7 @@
 <!-- Page générée automatiquement : les modifications faites ici seront perdues. -->
 
+[🇬🇧 English](https://github.com/L-Antre-des-Loutres/Cobblemon-RLM/wiki/Wamek-(EN))
+
 > Enfin évolué, les Guerriek sont fiers de leur force. Cependant, ils ne se reposent pas sur leurs lauriers et continuent de s’entraîner rigoureusement. Bien qu’ils possèdent de puissants pouvoirs psychiques, les Guerriek semblent préférer user de leur force physique en combat.
 
 <img src="https://github.com/L-Antre-des-Loutres/Cobblemon-RLM/wiki/images/wamek.png" alt="Guerriek" width="300">

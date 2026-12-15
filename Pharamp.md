@@ -1,5 +1,7 @@
 <!-- Page générée automatiquement : les modifications faites ici seront perdues. -->
 
+[🇬🇧 English](https://github.com/L-Antre-des-Loutres/Cobblemon-RLM/wiki/Ampharos-(EN))
+
 > Devenu un véritable canal d'énergie spirituelle, l'orbe sur sa queue agit comme un phare pour les âmes égarées. Il n'émet pas de lumière pour guider les navires, mais pour mener les esprits errants vers l'au-delà. Ses décharges électriques sont silencieuses, apparaissant comme des apparitions fantomatiques qui s'évanouissent à l'impact.
 
 <img src="https://github.com/L-Antre-des-Loutres/Cobblemon-RLM/wiki/images/ampharos-rlm.png" alt="Pharamp" width="300">

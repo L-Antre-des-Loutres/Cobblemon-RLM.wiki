@@ -1,5 +1,7 @@
 <!-- Page générée automatiquement : les modifications faites ici seront perdues. -->
 
+[🇬🇧 English](https://github.com/L-Antre-des-Loutres/Cobblemon-RLM/wiki/Ninjask-(EN))
+
 > Souvent appelé 'la rame du lac', cette variante de Ninjask est l'un des nageurs les plus rapides du monde Pokémon. En faisant vibrer ses pattes palmées à haute fréquence, il peut traverser la surface de l'eau en un clin d'œil.
 
 <img src="https://github.com/L-Antre-des-Loutres/Cobblemon-RLM/wiki/images/ninjask-rlm.png" alt="Ninjask" width="300">

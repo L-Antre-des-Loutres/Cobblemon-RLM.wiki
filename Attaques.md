@@ -1,5 +1,7 @@
 <!-- Page générée automatiquement : les modifications faites ici seront perdues. -->
 
+[🇬🇧 English](https://github.com/L-Antre-des-Loutres/Cobblemon-RLM/wiki/Moves-(EN))
+
 Les attaques inédites de Cobblemon RLM.
 
 | Nom | Effet | Identifiant | Pokémon |

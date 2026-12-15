@@ -1,5 +1,7 @@
 <!-- Page générée automatiquement : les modifications faites ici seront perdues. -->
 
+[🇬🇧 English](https://github.com/L-Antre-des-Loutres/Cobblemon-RLM/wiki/Chikorita-(EN))
+
 > La feuille sur la tête de ce Germignon est bordée d'un fin éclat métallique, durcie par les sols riches en minéraux dont il se nourrit. Méfiant envers tout ce qui l'approche de trop près, il baisse la tête et présente cette feuille comme un bouclier bien avant d'envisager la fuite.
 
 <img src="https://github.com/L-Antre-des-Loutres/Cobblemon-RLM/wiki/images/chikorita-rlm.png" alt="Germignon" width="300">

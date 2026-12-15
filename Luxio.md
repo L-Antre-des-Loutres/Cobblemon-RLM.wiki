@@ -1,5 +1,7 @@
 <!-- Page générée automatiquement : les modifications faites ici seront perdues. -->
 
+[🇬🇧 English](https://github.com/L-Antre-des-Loutres/Cobblemon-RLM/wiki/Luxio-(EN))
+
 > Protecteur vigilant, Luxio utilise sa vision nocturne exceptionnelle pour chasser sous le couvert de l'obscurité. Pendant la journée, sa nature féroce s'adoucit et on peut le voir s'entraîner joyeusement avec les jeunes Lixy de sa meute.
 
 <img src="https://github.com/L-Antre-des-Loutres/Cobblemon-RLM/wiki/images/luxio-rlm.png" alt="Luxio" width="300">

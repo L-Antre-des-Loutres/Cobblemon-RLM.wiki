@@ -1,5 +1,7 @@
 <!-- Page générée automatiquement : les modifications faites ici seront perdues. -->
 
+[🇬🇧 English](https://github.com/L-Antre-des-Loutres/Cobblemon-RLM/wiki/Fraxure-(EN))
+
 > Incisache a développé une multitude d'adaptations pour survivre dans son environnement difficile. Son corps est recouvert d'une armure épaisse et protectrice.
 
 <img src="https://github.com/L-Antre-des-Loutres/Cobblemon-RLM/wiki/images/fraxure-rlm.png" alt="Incisache" width="300">

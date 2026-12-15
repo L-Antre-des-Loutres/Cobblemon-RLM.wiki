@@ -1,5 +1,7 @@
 <!-- Page générée automatiquement : les modifications faites ici seront perdues. -->
 
+[🇬🇧 English](https://github.com/L-Antre-des-Loutres/Cobblemon-RLM/wiki/Aphelis-(EN))
+
 > Connus comme les fiers gardiens des cieux, les Aphelis nouent rarement des liens avec les humains. Ils sont farouchement protecteurs et interviennent souvent pour sauver d'autres Pokémon des griffes des braconniers.
 
 <img src="https://github.com/L-Antre-des-Loutres/Cobblemon-RLM/wiki/images/aphelis.png" alt="Aphelis" width="300">

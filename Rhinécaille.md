@@ -1,5 +1,7 @@
 <!-- Page générée automatiquement : les modifications faites ici seront perdues. -->
 
+[🇬🇧 English](https://github.com/L-Antre-des-Loutres/Cobblemon-RLM/wiki/Rineshell-(EN))
+
 > Bien que sa carapace métallique ne soit pas encore totalement formée, Rineshell possède un esprit têtu et ne recule jamais devant un défi. Il rêve du jour où sa plaque frontale sera assez solide pour résister à n'importe quel coup sans qu'il ait à bouger d'un muscle.
 
 <img src="https://github.com/L-Antre-des-Loutres/Cobblemon-RLM/wiki/images/rineshell.png" alt="Rhinécaille" width="300">

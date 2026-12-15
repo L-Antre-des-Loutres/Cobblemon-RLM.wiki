@@ -1,5 +1,7 @@
 <!-- Page générée automatiquement : les modifications faites ici seront perdues. -->
 
+[🇬🇧 English](https://github.com/L-Antre-des-Loutres/Cobblemon-RLM/wiki/Squirtle-(EN))
+
 > Ce Carapuce passe ses journées sur les falaises battues par les vents plutôt que dans l'eau calme, inclinant sa carapace dans les courants ascendants pour se laisser bousculer par les rafales. Il ne plane pas encore, mais il se dirige déjà avec sa queue à chaque chute, et chaque culbute lui en apprend un peu plus sur l'air.
 
 <img src="https://github.com/L-Antre-des-Loutres/Cobblemon-RLM/wiki/images/squirtle-rlm.png" alt="Carapuce" width="300">

@@ -1,5 +1,7 @@
 <!-- Page générée automatiquement : les modifications faites ici seront perdues. -->
 
+[🇬🇧 English](https://github.com/L-Antre-des-Loutres/Cobblemon-RLM/wiki/Togekiss-(EN))
+
 > Corrompu par la malveillance et les guerres incessantes des humains, ce Togekiss a perdu son esprit paisible. Il lutte constamment pour réprimer une rage draconique férale bouillonnant en lui. Il est désormais un annonciateur de conflits.
 
 <img src="https://github.com/L-Antre-des-Loutres/Cobblemon-RLM/wiki/images/togekiss-rlm.png" alt="Togekiss" width="300">
